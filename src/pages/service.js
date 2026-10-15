@@ -241,6 +241,15 @@ const Service = () => {
                         <h3>Departmental Service and Invitations</h3>
                         <ul>
                             <li>
+                                <strong>current (since 2026/09):</strong>{" "}
+                                interim staff member of the programme committee
+                                (
+                                <a href="https://vu.nl/en/student/participation-in-decision-making/programme-committees">
+                                    OLC
+                                </a>
+                                ) for the B.Sc. Computer Science at VU Amsterdam
+                            </li>
+                            <li>
                                 <strong>current (since 2024/09):</strong> staff
                                 member of the programme committee (
                                 <a href="https://vu.nl/en/student/participation-in-decision-making/programme-committees">

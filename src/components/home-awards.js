@@ -9,6 +9,12 @@ const Awards = () => {
             <div>
                 <p>My research has received the following distinctions:</p>
                 <p>
+                    <strong>Distinguished Reviewer Award</strong>
+                    <br />
+                    At the International Symposium on Empirical Software
+                    Engineering and Measurement (ESEM), 2026
+                </p>
+                <p>
                     <strong>Best Paper Award</strong>
                     <br />
                     At the European Conference on Software Architecture (ECSA),
@@ -20,7 +26,6 @@ const Awards = () => {
                         Review"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Reviewer Award</strong>
                     <br />
@@ -33,14 +38,12 @@ const Awards = () => {
                     At the International Conference on Software Architecture
                     (ICSA), 2026
                 </p>
-
                 <p>
                     <strong>Distinguished Reviewer Award</strong>
                     <br />
                     At the International Conference on Software Engineering
                     (ICSE), 2026
                 </p>
-
                 <p>
                     <strong>
                         Honorable Mention for Best Paper Award (Runner-Up)
@@ -55,7 +58,6 @@ const Awards = () => {
                         Efforts and Regulations"
                     </a>
                 </p>
-
                 <p>
                     <strong>
                         Nomination for Distinguished Paper Award (not awarded)
@@ -69,14 +71,12 @@ const Awards = () => {
                         ML-Enabled Systems? A Case Study on Model Integration"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Reviewer Award</strong>
                     <br />
                     At the European Conference on Software Architecture (ECSA),
                     2024
                 </p>
-
                 <p>
                     <strong>
                         Honorable Mention for Best Paper Award (Runner-Up)
@@ -90,7 +90,6 @@ const Awards = () => {
                         Mapping Study"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Artifact Award</strong>
                     <br />
@@ -102,7 +101,6 @@ const Awards = () => {
                         Understandability? A Controlled Experiment"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Artifact Award</strong>
                     <br />
@@ -114,7 +112,6 @@ const Awards = () => {
                         of RESTful Design Rules in Web APIs"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Paper Award</strong>
                     <br />
@@ -127,14 +124,12 @@ const Awards = () => {
                         Research Is Discussed on LinkedIn"
                     </a>
                 </p>
-
                 <p>
                     <strong>Best Reviewer Award</strong>
                     <br />
                     At the European Conference on Software Architecture (ECSA),
                     2022
                 </p>
-
                 <p>
                     <strong>infos Dissertation Award</strong>
                     <br />
@@ -146,7 +141,6 @@ const Awards = () => {
                         Metrics, Scenarios, and Patterns"
                     </a>
                 </p>
-
                 <p>
                     <strong>Best Presentation Award</strong>
                     <br />
@@ -158,7 +152,6 @@ const Awards = () => {
                         AI-Based Systems: A Systematic Mapping Study"
                     </a>
                 </p>
-
                 <p>
                     <strong>Distinguished Paper Award</strong>
                     <br />
@@ -170,7 +163,6 @@ const Awards = () => {
                         into Industry Practices and Challenges"
                     </a>
                 </p>
-
                 <p>
                     <strong>Best Student Paper Award</strong>
                     <br />
@@ -182,7 +174,6 @@ const Awards = () => {
                         Service-Based Systems"
                     </a>
                 </p>
-
                 <p>
                     <strong>Best Presentation Award</strong>
                     <br />
@@ -194,7 +185,6 @@ const Awards = () => {
                         Microservice-Based Systems"
                     </a>
                 </p>
-
                 <p>
                     <strong>Master Thesis Award</strong>
                     <br />
