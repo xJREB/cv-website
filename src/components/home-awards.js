@@ -7,7 +7,7 @@ const Awards = () => {
                 <FaAward></FaAward> Awards
             </h2>
             <div>
-                <p>My research has received the following distinctions:</p>
+                <p>I have received the following distinctions:</p>
                 <p>
                     <strong>Distinguished Reviewer Award</strong>
                     <br />

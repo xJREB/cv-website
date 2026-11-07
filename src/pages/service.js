@@ -7,6 +7,7 @@ const programCommitteeActivities = [
             "24th International Conference on Mining Software Repositories (MSR), Registered Reports Track",
             "24th International Conference on Software Architecture (ICSA), Research Track",
             "6th International Conference on AI Engineering (CAIN), Research Track",
+            "6th International Conference on AI Engineering (CAIN), Doctoral Symposium",
         ],
     },
     {
@@ -27,8 +28,10 @@ const programCommitteeActivities = [
             "19th European Conference on Software Architecture (ECSA), Research Track",
             "29th International Conference on Evaluation and Assessment in Software Engineering (EASE), Research Track",
             "3rd International Workshop on Responsible AI Engineering (RAIE)",
-            "22nd International Conference on Software Architecture (ICSA), Research Track and Artifact Evaluation",
-            "4th International Conference on AI Engineering (CAIN), Research Track and Doctoral Symposium",
+            "22nd International Conference on Software Architecture (ICSA), Research Track",
+            "22nd International Conference on Software Architecture (ICSA), Artifact Evaluation",
+            "4th International Conference on AI Engineering (CAIN), Research Track",
+            "4th International Conference on AI Engineering (CAIN), Doctoral Symposium",
         ],
     },
     {
@@ -41,7 +44,8 @@ const programCommitteeActivities = [
             "8th International Workshop on Green and Sustainable Software (GREENS)",
             "2nd International Workshop on Responsible AI Engineering (RAIE)",
             "31st International Conference on Software Analysis, Evolution and Reengineering (SANER), RENE Track",
-            "3rd International Conference on AI Engineering (CAIN), Research Track and Doctoral Symposium",
+            "3rd International Conference on AI Engineering (CAIN), Research Track",
+            "3rd International Conference on AI Engineering (CAIN), Doctoral Symposium",
         ],
     },
     {
