@@ -4,6 +4,7 @@ const programCommitteeActivities = [
     {
         year: 2027,
         items: [
+            "11th International Workshop on Green and Sustainable Software (GREENS)",
             "24th International Conference on Mining Software Repositories (MSR), Registered Reports Track",
             "24th International Conference on Software Architecture (ICSA), Research Track",
             "6th International Conference on AI Engineering (CAIN), Research Track",
